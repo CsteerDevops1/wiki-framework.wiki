@@ -3,3 +3,19 @@ CsteerDevops course study project. Wiki-framework is a fillable database in wiki
 Technologies: MongoDB for database, Flask for database API, React for Web UI and Telegram API.
 
 Project scheme can be found [here](https://miro.com/app/board/o9J_kwo6HM0=/).
+
+# WEB UI
+
+
+
+# API
+
+
+
+# Bots list
+
+
+
+# Deployment procedure
+
+
