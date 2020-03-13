@@ -6,12 +6,12 @@ Project scheme can be found [here](https://miro.com/app/board/o9J_kwo6HM0=/).
 
 Web UI is accessible through [http://188.124.37.185](http://188.124.37.185) <br /> 
 API documentation through [http://188.124.37.185:5000/api/wiki/doc](http://188.124.37.185:5000/api/wiki/doc) <br /> 
-Telegram bots: <br /> 
-https://t.me/cs_wiki_search_bot - that bot allow you to search information in database <br /> 
-https://t.me/cs_wiki_media_bot - that bot allow you to edit data, stored in database [TODO]
 
 # WEB UI
+Written in React <br />
+Currently is very WIP <br />
 
+Authors and maintainers: [Andrey](https://github.com/HacksDev) and [Kirill](https://github.com/kirillr123) <br /> <br />  
 
 
 # API
@@ -39,8 +39,11 @@ db_api uses pymongodb lib for client to mongo.
 API documentation is on /api/wiki/doc, auto-generated with SwaggerUI.
 API validates all the post requests with schema.json. All the communications with api are implemented over HTTP with json body. Examples of requests can be found on SwaggerUI page. 
 
-# Bots list
+Author and maintainer: [Mikhail](https://github.com/takikokos) <br /> 
 
+# Bots list
+https://t.me/cs_wiki_search_bot - that bot allows you to search information in database by "name" field with `/find somename` command <br />
+https://t.me/cs_wiki_media_bot - that bot allows you to edit data, stored in database [TODO]
 
 
 # Deployment procedure
