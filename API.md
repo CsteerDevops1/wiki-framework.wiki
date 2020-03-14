@@ -1,4 +1,3 @@
-# API
 
 Code is in coreService folder. [README](https://github.com/CsteerDevops1/wiki-framework/blob/develop/coreService/README.md) <br /> 
 
