@@ -8,7 +8,7 @@ To deploy on your ubuntu machine you need:
 3. Run `deploy.sh project_folder` to create or update running version of this project. Project folder will be created if it doesn't exist. Script uses develop branch for now. <br />
 4. It may asks for sudo access to install necessary requirements (git/docker) <br />
 
-This will launch 5 containers
+This will launch 6 containers
  - flask_api hosts flask server on 5000 port for api to database
  - user_bot cs_wiki_search_bot polling
  - init_bot cs_wiki_media_bot bot that allows you to edit data, stored in database 
