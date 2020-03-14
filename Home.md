@@ -16,4 +16,4 @@ Authors and maintainers: [Andrey](https://github.com/HacksDev) and [Kirill](http
 
 # Bots list
 https://t.me/cs_wiki_search_bot - that bot allows you to search information in database by "name" field with `/find somename` command <br />
-https://t.me/cs_wiki_media_bot - that bot allows you to edit data, stored in database [TODO]
+https://t.me/cs_wiki_media_bot - that bot allows you to edit data, stored in database 
