@@ -10,8 +10,8 @@ To deploy on your ubuntu machine you need:
 
 This will launch 6 containers
  - flask_api hosts flask server on 5000 port for api to database
- - user_bot cs_wiki_search_bot polling
- - init_bot cs_wiki_media_bot bot that allows you to edit data, stored in database 
+ - user_bot cs_wiki_search_bot polling, bot that allows you to search information in database by "name" field
+ - init_bot cs_wiki_media_bot polling, bot that allows you to edit data, stored in database 
  - translator this container translates names and descriptions for each not-translated document in database
  - web_ui hosts nginx on 8080, giving away web ui pages
  - mongodb_container mongo database, files in coreService/data/db
