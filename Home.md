@@ -8,6 +8,28 @@ Database document schema.json can be found [here](https://github.com/CsteerDevop
 Web UI is accessible through [http://188.124.37.185](http://188.124.37.185) <br /> 
 API documentation through [http://188.124.37.185:5000/api/wiki/doc](http://188.124.37.185:5000/api/wiki/doc) <br /> 
 
+# RUN
+To run this project follow this steps:
+.. code-block:: text
+
+    curl -O https://raw.githubusercontent.com/CsteerDevops1/wiki-framework/develop/deploy.sh
+    chmod a+x deploy.sh
+    ./deploy.sh project_dir
+
+# Structure
+All project divided into modules. Each module represents a service and contained in own folder
+List of services:
+1. Core Service
+2. WEB UI
+3. Telegram Bots
+4. Translator
+
+## Core Service
+Core service is API for interacting with database.
+[Core service root folder](https://github.com/CsteerDevops1/wiki-framework/tree/develop/coreService)
+You can run it locally:
+docker build -t flask . && docker run --name flask_api -d -p 5000:5000 flask
+
 ## WEB UI
 Written in React <br />
 Currently is very WIP <br />
