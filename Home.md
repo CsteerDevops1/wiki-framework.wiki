@@ -9,7 +9,7 @@ Web UI is accessible through [http://188.124.37.185](http://188.124.37.185) <br 
 API documentation through [http://188.124.37.185:5000/api/wiki/doc](http://188.124.37.185:5000/api/wiki/doc) <br /> 
 
 # RUN
-To run this project follow this steps:
+To run this project execute this commands:
 
     curl -O https://raw.githubusercontent.com/CsteerDevops1/wiki-framework/develop/deploy.sh
 
@@ -20,10 +20,10 @@ To run this project follow this steps:
 # Structure
 All project divided into modules. Each module represents a service and contained in own folder
 List of services:
-1. Core Service
-2. WEB UI
-3. Telegram Bots
-4. Translator
+1. [Core Service]()
+2. [WEB UI]()
+3. [Telegram Bots]()
+4. [Translator]()
 
 ## Core Service
 Core service is API for interacting with database.
