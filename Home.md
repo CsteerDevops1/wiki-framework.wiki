@@ -60,4 +60,9 @@ https://t.me/cs_wiki_search_bot - that bot allows you to search information in d
 https://t.me/cs_wiki_media_bot - that bot allows you to edit data, stored in database 
 
 ### Translator
-It 
+Background name field translator. This use Yandex Translator for translating.
+
+Working description:<br />
+This is trying to get objects which have empty 'russian_name' field from API every 10 seconds
+If it get objects it try to translate 'name' field of each object with 1 second interval
+Also it translate 'description' field and put result in 'russian_description' field
