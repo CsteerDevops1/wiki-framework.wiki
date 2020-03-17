@@ -33,7 +33,8 @@ You can check that the app is working. Try:
 - https://t.me/cs_wiki_media_bot for Edit Bot testing
 
 # Structure
-All project divided into modules. Each module represents a service and contained in own folder<br />
+All project divided into modules. Each module represents a service and contained in own folder.
+
 List of services:
 1. [Core Service]()
 2. [WEB UI]()
@@ -44,6 +45,7 @@ List of services:
 Core service is API for interacting with database.
 [Core service root folder](https://github.com/CsteerDevops1/wiki-framework/tree/develop/coreService)
 You can run it locally:
+
 docker build -t flask . && docker run --name flask_api -d -p 5000:5000 flask
 
 ## WEB UI
