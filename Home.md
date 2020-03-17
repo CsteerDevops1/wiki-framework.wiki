@@ -41,7 +41,7 @@ List of services:
 3. [Telegram Bots](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Search-Bot)
 4. [Translator](https://github.com/CsteerDevops1/wiki-framework/wiki/Translator)
 
-
+<br />
 ### Core Service
 Core service is API for interacting with database.
 [Core service root folder](https://github.com/CsteerDevops1/wiki-framework/tree/develop/coreService)
@@ -53,7 +53,7 @@ You can run it locally:
 Written in React <br />
 Currently is very WIP <br />
 
-Authors and maintainers: [Andrey](https://github.com/HacksDev) and [Kirill](https://github.com/kirillr123) <br /> <br />  
+Authors and maintainers: [Andrey](https://github.com/HacksDev) and [Kirill](https://github.com/kirillr123) 
 
 ### Bots list
 https://t.me/cs_wiki_search_bot - that bot allows you to search information in database by "name" field with `/find somename` command <br />
