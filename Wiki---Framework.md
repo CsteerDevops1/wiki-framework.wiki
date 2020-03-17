@@ -17,7 +17,10 @@ To run this project execute this commands:
 
     ./deploy.sh project_dir
 
-If you didn't have docker-compose early, you should logout and login in your system account and run `deploy.sh` again <br />
+If you didn't have docker-compose early, you should logout and login in your system account and run `deploy.sh` again.
+It will continue work. After you need to configure `.env` files in `project_name/telegramBots/initBot/.env` and
+`project_name/telegramBots/userBot/.env`
+
 # Structure
 All project divided into modules. Each module represents a service and contained in own folder
 List of services:
