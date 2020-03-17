@@ -10,5 +10,5 @@ This is trying to get objects which have empty 'russian_name' field from API eve
 If it get objects it try to translate 'name' field of each object with 1 second interval
 Also it translate 'description' field and put result in 'russian_description' field
 
-Requirements:
-requests=2.23.0
+Requirements:<br />
+`requests=2.23.0`
