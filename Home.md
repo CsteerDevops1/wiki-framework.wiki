@@ -39,9 +39,9 @@ List of services:
 1. [Core Service](https://github.com/CsteerDevops1/wiki-framework/wiki/API)
 2. [WEB UI](https://github.com/CsteerDevops1/wiki-framework/wiki/WEB-UI)
 3. [Telegram Bots](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Search-Bot)
-4. [Translator](https://github.com/CsteerDevops1/wiki-framework/wiki/Translator)
+4. [Translator](https://github.com/CsteerDevops1/wiki-framework/wiki/Translator)<br />
 
-<br />
+
 ### Core Service
 Core service is API for interacting with database.
 [Core service root folder](https://github.com/CsteerDevops1/wiki-framework/tree/develop/coreService)
