@@ -17,11 +17,20 @@ To run this project execute this commands:
 
     ./deploy.sh project_dir
 
-If you didn't have docker-compose early, you should `logout` and `login` in your system account and run `deploy.sh` again.
-It will continue work.
+If you didn't have docker-compose early, you should `logout` and `login` in your system account to add your account in docker group.
 
-After you need to configure `.env` files in `project_name/telegramBots/initBot/.env` and
-`project_name/telegramBots/userBot/.env`
+Then you need to configure `.env` files in `project_name/telegramBots/initBot/.env` and
+`project_name/telegramBots/userBot/.env`. Or just create empty files in order to configure them later.
+
+After all run `deploy.sh` again. It will continue work.
+
+# Working
+
+You can check that the app is working. Try:
+- http://localhost:5000/api/wiki/doc for API testing
+- http://localhost:8080 for WEB UI testing
+- https://t.me/cs_wiki_search_bot for Search Bot testing
+- https://t.me/cs_wiki_media_bot for Edit Bot testing
 
 # Structure
 All project divided into modules. Each module represents a service and contained in own folder
