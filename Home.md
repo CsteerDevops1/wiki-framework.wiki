@@ -8,13 +8,13 @@ Database document schema.json can be found [here](https://github.com/CsteerDevop
 Web UI is accessible through [http://188.124.37.185](http://188.124.37.185) <br /> 
 API documentation through [http://188.124.37.185:5000/api/wiki/doc](http://188.124.37.185:5000/api/wiki/doc) <br /> 
 
-# WEB UI
+## WEB UI
 Written in React <br />
 Currently is very WIP <br />
 
 Authors and maintainers: [Andrey](https://github.com/HacksDev) and [Kirill](https://github.com/kirillr123) <br /> <br />  
 
 
-# Bots list
+## Bots list
 https://t.me/cs_wiki_search_bot - that bot allows you to search information in database by "name" field with `/find somename` command <br />
 https://t.me/cs_wiki_media_bot - that bot allows you to edit data, stored in database 
