@@ -41,20 +41,23 @@ List of services:
 3. [Telegram Bots](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Search-Bot)
 4. [Translator](https://github.com/CsteerDevops1/wiki-framework/wiki/Translator)
 
-## Core Service
+### Core Service
 Core service is API for interacting with database.
 [Core service root folder](https://github.com/CsteerDevops1/wiki-framework/tree/develop/coreService)
 You can run it locally:
 
     docker build -t flask . && docker run --name flask_api -d -p 5000:5000 flask
 
-## WEB UI
+### WEB UI
 Written in React <br />
 Currently is very WIP <br />
 
 Authors and maintainers: [Andrey](https://github.com/HacksDev) and [Kirill](https://github.com/kirillr123) <br /> <br />  
 
 
-## Bots list
+### Bots list
 https://t.me/cs_wiki_search_bot - that bot allows you to search information in database by "name" field with `/find somename` command <br />
 https://t.me/cs_wiki_media_bot - that bot allows you to edit data, stored in database 
+
+### Translator
+It 
