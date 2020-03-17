@@ -33,7 +33,7 @@ You can check that the app is working. Try:
 - https://t.me/cs_wiki_media_bot for Edit Bot testing
 
 # Structure
-All project divided into modules. Each module represents a service and contained in own folder
+All project divided into modules. Each module represents a service and contained in own folder<br />
 List of services:
 1. [Core Service]()
 2. [WEB UI]()
