@@ -39,7 +39,7 @@ List of services:
 1. [Core Service](https://github.com/CsteerDevops1/wiki-framework/wiki/API)
 2. [WEB UI](https://github.com/CsteerDevops1/wiki-framework/wiki/WEB-UI)
 3. [Telegram Bots](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Search-Bot)
-4. [Translator](https://github.com/CsteerDevops1/wiki-framework/wiki/Translator)<br />
+4. [Translator](https://github.com/CsteerDevops1/wiki-framework/wiki/Translator)
 
 
 ### Core Service
