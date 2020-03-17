@@ -9,7 +9,7 @@ Web UI is accessible through [http://188.124.37.185](http://188.124.37.185) <br 
 API documentation through [http://188.124.37.185:5000/api/wiki/doc](http://188.124.37.185:5000/api/wiki/doc) <br /> 
 
 # RUN
-To run this project execute this commands:
+To run this project execute this commands:`sadasda`
 
     `curl -O https://raw.githubusercontent.com/CsteerDevops1/wiki-framework/develop/deploy.sh`
 
