@@ -12,5 +12,9 @@ This is trying to get objects which have empty 'russian_name' field from API eve
 If it get objects it try to translate 'name' field of each object with 1 second interval
 Also it translate 'description' field and put result in 'russian_description' field
 
+## Environment
+`API_KEY` - yandex translator API key<br />
+`API_ADDRESS` - url to [API](https://github.com/CsteerDevops1/wiki-framework/wiki/API)
+
 ## Requirements:
 `requests=2.23.0`
