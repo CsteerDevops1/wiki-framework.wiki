@@ -24,6 +24,8 @@ Then you need to configure `.env` files in `project_name/telegramBots/initBot/.e
 
 After all run `deploy.sh` again. It will continue work.
 
+[More information about deployment procedure](https://github.com/CsteerDevops1/wiki-framework/wiki/Deployment-procedure)
+
 # Working
 
 You can check that the app is working. Try:
