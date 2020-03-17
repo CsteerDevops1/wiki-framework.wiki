@@ -11,11 +11,13 @@ API documentation through [http://188.124.37.185:5000/api/wiki/doc](http://188.1
 # RUN
 To run this project execute this commands:
 
-    curl -O https://raw.githubusercontent.com/CsteerDevops1/wiki-framework/develop/deploy.sh
+    `curl -O https://raw.githubusercontent.com/CsteerDevops1/wiki-framework/develop/deploy.sh`
 
     chmod a+x deploy.sh
 
     ./deploy.sh project_dir
+
+
 
 # Structure
 All project divided into modules. Each module represents a service and contained in own folder
