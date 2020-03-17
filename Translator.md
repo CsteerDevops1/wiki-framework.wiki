@@ -14,7 +14,7 @@ Also it translate 'description' field and put result in 'russian_description' fi
 
 ## Environment
 `API_KEY` - yandex translator API key<br />
-`API_ADDRESS` - url to [API](https://github.com/CsteerDevops1/wiki-framework/wiki/API)
+`API_ADDRESS` - url to [API service](https://github.com/CsteerDevops1/wiki-framework/wiki/API)
 
 ## Requirements:
 `requests=2.23.0`
