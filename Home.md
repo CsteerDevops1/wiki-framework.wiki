@@ -11,7 +11,6 @@ API documentation through [http://188.124.37.185:5000/api/wiki/doc](http://188.1
 # RUN
 To run this project follow this steps:
 .. code-block:: text
-
     curl -O https://raw.githubusercontent.com/CsteerDevops1/wiki-framework/develop/deploy.sh
     chmod a+x deploy.sh
     ./deploy.sh project_dir
