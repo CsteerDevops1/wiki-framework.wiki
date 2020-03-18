@@ -5,7 +5,15 @@ Don't run docker-compose by yourself, docker will set wrong rights on ~/.volumes
 To deploy on your ubuntu machine you need:
 1. Download or copy deploy.sh script from root folder in repository on your machine (currently this file is only on develop branch)
 
+To run this project execute this commands:
 
+    curl -O https://raw.githubusercontent.com/CsteerDevops1/wiki-framework/develop/deploy.sh
+
+    chmod a+x deploy.sh
+
+    ./deploy.sh project_dir
+
+If
     curl -O https://raw.githubusercontent.com/CsteerDevops1/wiki-framework/develop/deploy.sh
 
 
