@@ -28,9 +28,9 @@ To run this project execute this commands:
 If you didn't have docker-compose early, you should `logout` and `login` in your system account to add your account in docker group.
 
 Then you need to configure `.env` files in `project_name/telegramBots/initBot/.env` and
-`project_name/telegramBots/userBot/.env`. Or just create empty files in order to configure them later.
+`project_name/telegramBots/userBot/.env`. Or just leave them empty and configure later.
 
-After all run `deploy.sh` again. It will continue work.
+After that run `deploy.sh` again. 
 
 More information about [deployment procedure](https://github.com/CsteerDevops1/wiki-framework/wiki/Deployment-procedure)
 
