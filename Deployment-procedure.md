@@ -1,13 +1,23 @@
+## Attention!
 Don't run docker-compose by yourself, docker will set wrong rights on ~/.volumes/mongo/data/db folder, which is used by mongodb. Docker-compose elf file will be downloaded to pwd and used in script.
 
+## Run
 To deploy on your ubuntu machine you need:
 1. Download or copy deploy.sh script from root folder in repository on your machine (currently this file is only on develop branch)
+
+    curl -O https://raw.githubusercontent.com/CsteerDevops1/wiki-framework/develop/deploy.sh
+
 2. Ensure that .env files are created or environment variables set in proper containers:
   - telegramBots/userBot/.env - used to set telegram proxy and bot token
   - telegramBots/initBot/.env - used to set bot token <br />
   You can remove bots from docker-compose, if you don't need them
-3. Ensure that you have permissions to run docker (try `docker ps` and check if there are no permissions denied errors). If docker is not installed you will have to run script twice (it's gonna fail first time) <br />
+3. Ensure that you have permissions to run docker (try `docker ps` and check if there are no permissions denied errors). If docker is not installed you will have to run the script twice (it's gonna fail first time). `Logout` and `login` in your account to get docker permissions and run the script again. <br />
 4. Run `deploy.sh project_folder` to create or update running version of this project. Project folder will be created if it doesn't exist. Script uses develop branch for now. <br />
+
+    chmod a+x deploy.sh
+
+    ./deploy.sh project_dir
+
 5. It may asks for sudo access to install necessary requirements (git/docker) <br />
 
 This will launch 6 containers
