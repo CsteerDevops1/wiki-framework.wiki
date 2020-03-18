@@ -2,7 +2,7 @@
 Don't run docker-compose by yourself, docker will set wrong rights on `~/.volumes/mongo/data/db` folder, which is used by mongodb. Docker-compose elf file will be downloaded to pwd and used in script.
 
 ## Requirements
-Your system should have these programs:
+Your system should have these programs on Linux:
 - git
 - docker-compose
 
