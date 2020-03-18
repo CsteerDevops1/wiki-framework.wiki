@@ -29,7 +29,7 @@ Download by curl:
 You can remove bots from docker-compose, if you don't need them. Or create empty files in order to configure them later.
 
 3. Ensure that you have permissions to run docker (try `docker ps` and check if there are no permissions denied errors). If docker is not installed you will have to run the script twice (it's gonna fail first time). `logout` and `login` in your account to get docker permissions and run the script again. <br />
-4. Run `deploy.sh project_folder` to create or update running version of this project. Project folder will be created if it doesn't exist. Script uses develop branch for now. <br />
+4. Run `deploy.sh project_folder` to create or update running version of this project. Project folder will be created if it doesn't exist. Script uses develop branch for now:
 
     chmod a+x deploy.sh
 
