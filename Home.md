@@ -52,21 +52,17 @@ List of services:
   3.2 [CS Wiki Media Bot]()<br />
 4. [Translator](https://github.com/CsteerDevops1/wiki-framework/wiki/Translator)
 
+# Short description of services
+
 ### Core Service
 Core service is API for interacting with database.
-[Core service root folder](https://github.com/CsteerDevops1/wiki-framework/tree/develop/coreService)
-You can run it locally:
 
-    docker build -t flask . && docker run --name flask_api -d -p 5000:5000 flask
+### WEB UI
+Powered by Nginx and React. Allow to get, add, edit and delete object in database.
 
 ### Bots list
-https://t.me/cs_wiki_search_bot - that bot allows you to search information in database by "name" field with `/find somename` command <br />
-https://t.me/cs_wiki_media_bot - that bot allows you to edit data, stored in database 
+CS Wiki Search Bot - that bot allows you to search information in database by "name" field with `/find somename` command. <br />
+CS Wiki Media Bot - that bot allows you to edit data, stored in database.
 
 ### Translator
 Background name field translator. This use Yandex Translator for translating.
-
-Working description:<br />
-This is trying to get objects which have empty 'russian_name' field from API every 10 seconds
-If it get objects it try to translate 'name' field of each object with 1 second interval
-Also it translate 'description' field and put result in 'russian_description' field
