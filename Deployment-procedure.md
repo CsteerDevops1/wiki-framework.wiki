@@ -39,13 +39,13 @@ Use these command to run the script:
 
 5. It may asks for sudo access to install necessary requirements (git/docker) <br />
 
-This will launch 6 containers
- - flask_api hosts flask server on 5000 port for api to database
- - user_bot cs_wiki_search_bot polling, bot that allows you to search information in database by "name" field
- - init_bot cs_wiki_media_bot polling, bot that allows you to edit data, stored in database 
- - translator this container translates names and descriptions for each not-translated document in database
- - web_ui hosts nginx on 8080, giving away web ui pages
- - mongodb_container mongo database, files in ~/.volumes/mongo/data/db
+This will launch 6 containers:
+ - `flask_api` hosts flask server on 5000 port for api to database
+ - `user_bot` cs_wiki_search_bot polling, bot that allows you to search information in database by "name" field
+ - `init_bot` cs_wiki_media_bot polling, bot that allows you to edit data, stored in database 
+ - `translator` this container translates names and descriptions for each not-translated document in database
+ - `web_ui` hosts nginx on 8080, giving away web ui pages
+ - `mongodb_container` mongo database, files in ~/.volumes/mongo/data/db
 
 Known problems:<br />
  - if script installs docker, it will fail running docker-compose - you need to ensure that your groups are updated and you are in docker group
