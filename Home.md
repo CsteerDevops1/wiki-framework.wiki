@@ -1,6 +1,6 @@
 CsteerDevops course study project. Wiki-framework is a fillable database in wiki format, deployed using Docker containers. Can be interacted with using either Web UI or Telegram Bots. Currently is being deployed to nginx server.
 
-Last validated changes on [`develop`](https://github.com/CsteerDevops1/wiki-framework/tree/develop) branch.
+Last validated changes in [`develop`](https://github.com/CsteerDevops1/wiki-framework/tree/develop) branch.
 
 Technologies:
 - MongoDB
