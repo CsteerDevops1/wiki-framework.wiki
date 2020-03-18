@@ -1,5 +1,5 @@
 ## Attention!
-Don't run docker-compose by yourself, docker will set wrong rights on `~/.volumes/mongo/data/db folder`, which is used by mongodb. Docker-compose elf file will be downloaded to pwd and used in script.
+Don't run docker-compose by yourself, docker will set wrong rights on `~/.volumes/mongo/data/db` folder, which is used by mongodb. Docker-compose elf file will be downloaded to pwd and used in script.
 
 ## Run
 To deploy on your ubuntu machine you need:
