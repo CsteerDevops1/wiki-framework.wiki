@@ -54,7 +54,7 @@ List of services:
 
 # Short description of services
 
-### Core Service
+### [Core Service](https://github.com/CsteerDevops1/wiki-framework/wiki/API)
 Core service is API for interacting with database.
 
 ### WEB UI
