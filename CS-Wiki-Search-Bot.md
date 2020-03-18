@@ -20,5 +20,10 @@ PROXY_PASSWORD=
 Only HTTP proxies available.
 
 ## Usage
-Use `/find something` command.
+Use `/find something` command
+
+`/find_id _id` to search by id
+
+`/list_all` to get list of all records
+
 Inline mode also available: type `@cs_wiki_search_bot [search query]` and choose proper response.
