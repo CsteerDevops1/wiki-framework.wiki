@@ -4,13 +4,13 @@ Don't run docker-compose by yourself, docker will set wrong rights on `~/.volume
 ## Requirements
 Your system should have these programs on Linux:
 - git
-- docker-compose
+- docker
 
 You can install it by yourself using `apt-get`:
 
     sudo apt-get update
 
-    sudo apt-get install -y git docker-compose
+    sudo apt-get install -y git docker.io
 
 Or you can use a script below for it. The script will install all requirements and run the project.
 
