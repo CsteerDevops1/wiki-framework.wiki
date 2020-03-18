@@ -1,12 +1,19 @@
 CsteerDevops course study project. Wiki-framework is a fillable database in wiki format, deployed using Docker containers. Can be interacted with using either Web UI or Telegram Bots. Currently is being deployed to nginx server.
 
-Technologies: MongoDB for database, Flask for database API, React for Web UI and Telegram API.
+Last validated changes on `develop` branch.
+
+Technologies:
+- MongoDB
+- python 3.7 with framework Flask
+- React
+- nginx
+- Telegram API
 
 Project schema can be found [here](https://miro.com/app/board/o9J_kwo6HM0=/). <br /> 
 Database document schema.json can be found [here](https://github.com/CsteerDevops1/wiki-framework/blob/develop/coreService/schema.json)
 
 Web UI is accessible through [http://188.124.37.185](http://188.124.37.185) <br /> 
-API documentation through [http://188.124.37.185:5000/api/wiki/doc](http://188.124.37.185:5000/api/wiki/doc) <br /> 
+API documentation (swagger) through [http://188.124.37.185:5000/api/wiki/doc](http://188.124.37.185:5000/api/wiki/doc) <br /> 
 
 # RUN
 To run this project execute this commands:
