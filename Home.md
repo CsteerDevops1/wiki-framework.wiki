@@ -8,6 +8,7 @@ Technologies:
 - React
 - Nginx
 - Telegram API
+- Docker-compose
 
 Project schema can be found [here](https://miro.com/app/board/o9J_kwo6HM0=/). <br /> 
 Database document schema.json can be found [here](https://github.com/CsteerDevops1/wiki-framework/blob/develop/coreService/schema.json)
