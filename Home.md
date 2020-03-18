@@ -49,7 +49,7 @@ List of services:
 2. [WEB UI](https://github.com/CsteerDevops1/wiki-framework/wiki/WEB-UI)
 3. Telegram Bots<br />
   3.1 [CS Wiki Search Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Search-Bot)<br />
-  3.2 [CS Wiki Media Bot]()<br />
+  3.2 [CS Wiki Media Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Media-Bot)<br />
 4. [Translator](https://github.com/CsteerDevops1/wiki-framework/wiki/Translator)
 
 # Short description of services
@@ -57,12 +57,12 @@ List of services:
 ### [Core Service](https://github.com/CsteerDevops1/wiki-framework/wiki/API)
 Core service is API for interacting with database.
 
-### WEB UI
+### [WEB UI](https://github.com/CsteerDevops1/wiki-framework/wiki/WEB-UI)
 Powered by Nginx and React. Allow to get, add, edit and delete object in database.
 
 ### Bots list
-CS Wiki Search Bot - that bot allows you to search information in database by "name" field with `/find somename` command. <br />
-CS Wiki Media Bot - that bot allows you to edit data, stored in database.
+[CS Wiki Search Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Search-Bot) - that bot allows you to search information in database by "name" field with `/find somename` command. <br />
+[CS Wiki Media Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Media-Bot) - that bot allows you to edit data, stored in database.
 
-### Translator
+### [Translator](https://github.com/CsteerDevops1/wiki-framework/wiki/Translator)
 Background name field translator. This use Yandex Translator for translating.
