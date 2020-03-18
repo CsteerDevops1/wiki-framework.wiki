@@ -4,9 +4,9 @@ Last validated changes on `develop` branch.
 
 Technologies:
 - MongoDB
-- python 3.7 with framework Flask
+- Python 3.7 with framework Flask
 - React
-- nginx
+- Nginx
 - Telegram API
 
 Project schema can be found [here](https://miro.com/app/board/o9J_kwo6HM0=/). <br /> 
