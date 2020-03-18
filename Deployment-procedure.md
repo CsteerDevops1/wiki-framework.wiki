@@ -4,9 +4,10 @@ Don't run docker-compose by yourself, docker will set wrong rights on ~/.volumes
 ## Run
 To deploy on your ubuntu machine you need:
 1. Download or copy deploy.sh script from root folder in repository on your machine (currently this file is only on develop branch)
-Text:
+
 
     curl -O https://raw.githubusercontent.com/CsteerDevops1/wiki-framework/develop/deploy.sh
+
 
 2. Ensure that .env files are created or environment variables set in proper containers:
   - telegramBots/userBot/.env - used to set telegram proxy and bot token
