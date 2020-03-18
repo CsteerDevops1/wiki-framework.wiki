@@ -9,14 +9,6 @@ To run this project execute this commands:
 
     curl -O https://raw.githubusercontent.com/CsteerDevops1/wiki-framework/develop/deploy.sh
 
-    chmod a+x deploy.sh
-
-    ./deploy.sh project_dir
-
-If
-    curl -O https://raw.githubusercontent.com/CsteerDevops1/wiki-framework/develop/deploy.sh
-
-
 2. Ensure that .env files are created or environment variables set in proper containers:
   - telegramBots/userBot/.env - used to set telegram proxy and bot token
   - telegramBots/initBot/.env - used to set bot token <br />
