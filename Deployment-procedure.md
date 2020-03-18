@@ -1,6 +1,19 @@
 ## Attention!
 Don't run docker-compose by yourself, docker will set wrong rights on `~/.volumes/mongo/data/db` folder, which is used by mongodb. Docker-compose elf file will be downloaded to pwd and used in script.
 
+## Requirements
+
+- git
+- docker-compose
+
+You can install it by yourself using `apt-get`:
+
+    sudo apt-get update
+
+    sudo apt-get install -y git docker-compose
+
+Or you can use a script below for it. The script will install all requirements and run the project.
+
 ## Run
 To deploy on your ubuntu machine you need:
 1. Download or copy deploy.sh script from root folder in repository on your machine (currently this file is only on develop branch)
