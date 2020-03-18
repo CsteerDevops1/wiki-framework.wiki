@@ -58,12 +58,6 @@ You can run it locally:
 
     docker build -t flask . && docker run --name flask_api -d -p 5000:5000 flask
 
-### WEB UI
-Written in React <br />
-Currently is very WIP <br />
-
-Authors and maintainers: [Andrey](https://github.com/HacksDev) and [Kirill](https://github.com/kirillr123) 
-
 ### Bots list
 https://t.me/cs_wiki_search_bot - that bot allows you to search information in database by "name" field with `/find somename` command <br />
 https://t.me/cs_wiki_media_bot - that bot allows you to edit data, stored in database 
