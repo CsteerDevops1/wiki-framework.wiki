@@ -39,8 +39,9 @@ More information about [deployment procedure](https://github.com/CsteerDevops1/w
 You can check that the app is working. Try:
 - http://localhost:5000/api/wiki/doc for API testing
 - http://localhost:8080 for WEB UI testing
-- https://t.me/cs_wiki_search_bot for Search Bot testing
-- https://t.me/cs_wiki_media_bot for Edit Bot testing
+- https://t.me/cs_wiki_search_bot - Search Bot
+- https://t.me/cs_wiki_media_bot - Bot for adding data
+- https://t.me/cs_wiki_edit_bot - Edit Bot
 
 # Structure
 All project divided into modules. Each module represents a service and contained in own folder.
@@ -51,6 +52,7 @@ List of services:
 3. [Telegram Bots](https://github.com/CsteerDevops1/wiki-framework/wiki/Common-Info-about-Telegram-Bots)<br />
   3.1 [CS Wiki Search Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Search-Bot)<br />
   3.2 [CS Wiki Media Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Media-Bot)<br />
+  3.3 [CS Wiki Edit Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Edit-Bot)<br />
 4. [Translator](https://github.com/CsteerDevops1/wiki-framework/wiki/Translator)
 
 # Short description of services
@@ -63,7 +65,8 @@ Powered by Nginx and React. Allow to get, add, edit and delete object in databas
 
 ### [Bots list](https://github.com/CsteerDevops1/wiki-framework/wiki/Common-Info-about-Telegram-Bots)
 [CS Wiki Search Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Search-Bot) - that bot allows you to search information in database. <br />
-[CS Wiki Media Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Media-Bot) - that bot allows you to edit data, stored in database.
+[CS Wiki Media Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Media-Bot) - that bot allows you to add data, stored in database.
+[CS Wiki Edit Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Edit-Bot) - that bot allows you to edit data, stored in database. You can use inline Wiki Search Bot to choose object from db.
 
 ### [Translator](https://github.com/CsteerDevops1/wiki-framework/wiki/Translator)
 Background name field translator. This use Yandex Translator for translating.
