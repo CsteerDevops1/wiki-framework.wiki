@@ -29,5 +29,5 @@ Then you should confirm your choice and choose field to edit. Bot offers keyboar
 
 Then you should send new value for this field. It will REPLACE (even arrays) old value. <br/>
 Send text message to update text field.<br/>
-Send photo/video/voice/audio/document to add them to list. At the end press "Finish" button (or just type finish).<br/>
+Send photo/video/voice/audio/document to add them to list. At the end press "Finish" button (or just type finish) to update media content field (for example "attachments").<br/>
 Send commas-separated values to set new text array field.<br/>
