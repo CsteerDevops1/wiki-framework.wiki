@@ -65,7 +65,7 @@ Powered by Nginx and React. Allow to get, add, edit and delete object in databas
 
 ### [Bots list](https://github.com/CsteerDevops1/wiki-framework/wiki/Common-Info-about-Telegram-Bots)
 [CS Wiki Search Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Search-Bot) - that bot allows you to search information in database. <br />
-[CS Wiki Media Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Media-Bot) - that bot allows you to add data, stored in database.
+[CS Wiki Media Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Media-Bot) - that bot allows you to add data, stored in database. <br />
 [CS Wiki Edit Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Edit-Bot) - that bot allows you to edit data, stored in database. You can use inline Wiki Search Bot to choose object from db.
 
 ### [Translator](https://github.com/CsteerDevops1/wiki-framework/wiki/Translator)
