@@ -6,7 +6,7 @@ Require `telegramBots/editBot/.env` file to successfully start container specifi
 
 .env file should contain:
 ```
-USER_BOT_TOKEN=<TOKEN>
+TG_TOKEN=<TOKEN>
 API_HOST=
 API_PORT=
 ```
