@@ -1,7 +1,8 @@
 # Project roles
 
-* Abrash Mikhail - Backend Developer, Core service #coreapp
-* Kalashnikov Ivan - tg bots Developer #tgbot
-* Kirill Radzanovskiy - Frontend Developer #webui
-* Alexey Ustinov - Backend Developer, Applied tasks #rnd
-* Anna Loginova
+* Abrash Mikhail @takikokos - Backend Developer, Core service #coreapp
+* Kalashnikov Ivan @Kioans @wiki-bot - tg bots Developer #tgbot
+* Kirill Radzanovskiy @kirillr123 - Frontend Developer #webui
+* Alexey Ustinov @Raxel55 - Backend Developer, Applied tasks #rnd
+* Daniil Gerbovets @dangerb3
+* Anna Loginova @esclide
