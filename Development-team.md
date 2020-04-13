@@ -6,3 +6,4 @@
 * Alexey Ustinov @Raxel55 - Backend Developer, Applied tasks #rnd
 * Daniil Gerbovets @dangerb3
 * Anna Loginova @esclide
+* Andrey Mokrousov @HacksDev - Frontend (React) Developer
