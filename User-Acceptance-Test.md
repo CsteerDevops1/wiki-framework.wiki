@@ -1,0 +1,5 @@
+# WEB UI.
+1. Main page should display data for 10 random items from database. Data should include: Name, shortened description, thumbnail picture. Each item should be clickable, it should forward us to particular item page. It should have search line with searchsuggest. Also it should have Add Item button.
+2. Item page should display all the data about item. It also should have buttons for Edit and Delete.
+3. Add Item and Edit Item should be quite same pages.
+4. Delete button should ask for confirmation.
