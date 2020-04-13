@@ -3,3 +3,11 @@
 2. Item page should display all the data about item. It also should have buttons for Edit and Delete.
 3. Add Item and Edit Item should be quite same pages.
 4. Delete button should ask for confirmation.
+
+# Search Bot.
+
+# Editor Bot.
+
+# Statistics page.
+
+# Applied jobs.
