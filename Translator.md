@@ -18,4 +18,4 @@ This is trying to get objects which have empty `russian_name` field from API eve
 `requests=2.23.0`
 
 
-Author and maintainer: Raxel55 (Aleksey)
+Author and maintainer: @Raxel55 (Aleksey)
