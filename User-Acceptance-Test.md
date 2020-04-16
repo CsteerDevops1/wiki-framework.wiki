@@ -12,6 +12,10 @@
 5. For any found item there should be the link to editor bot. Link should activate edit process for this item in Editor Bot.
 
 # Editor Bot.
+1. Editor bot should provide the possibility to add/edit/remove any element with all its data and metadata.
+2. Before edit process user should be able to see current data and metadata.
+3. Add process and edit process should have the same interface.
+4. Delete item process should ask for confirmation.
 
 # Statistics page.
 
