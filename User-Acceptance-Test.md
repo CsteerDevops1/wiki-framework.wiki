@@ -5,6 +5,11 @@
 4. Delete button should ask for confirmation.
 
 # Search Bot.
+1. It should be possible to find any item from database using this bot by name or id.
+2. After item is found user should be able to get all the data and metadata about it.
+3. User should be able to download article about the item. PDF format.
+4. Search process should be user-friendly as much as possible.
+5. For any found item there should be the link to editor bot. Link should activate edit process for this item in Editor Bot.
 
 # Editor Bot.
 
