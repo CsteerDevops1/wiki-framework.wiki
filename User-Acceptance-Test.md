@@ -22,6 +22,6 @@
 # Applied jobs.
 ## Cron Translator.
 It tries to get objects which have empty (i.e. value is '') `russian_name` and `russian_description` fields from API every 10 seconds.
-If it get objects it try to translate `name` and `description` fields of each object with 1 second interval.
+If it get objects it tries to translate `name` and `description` fields of each object with 1 second interval.
 
 This **works correctly** if a **translation** of these fields is **added** to the database **15 seconds** after adding an object with empty `name` or `description` fields.
