@@ -1,1 +1,0 @@
-Information about CS Wiki Media Bot
