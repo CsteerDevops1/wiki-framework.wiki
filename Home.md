@@ -1,4 +1,4 @@
-CsteerDevops course study project. Wiki-framework is a fillable database in wiki format, deployed using Docker containers. Can be interacted with using either Web UI or Telegram Bots. Currently is being deployed to nginx server.
+CsteerDevops course study project. Wiki-framework is a fillable database in wiki format, deployed using Docker containers. It can be interacted with using either Web UI or Telegram Bots. Currently is being deployed to nginx server.
 
 Last validated changes in [`develop`](https://github.com/CsteerDevops1/wiki-framework/tree/develop) branch.
 
@@ -17,7 +17,7 @@ Web UI is accessible through [http://wf.csteer.pro/](http://wf.csteer.pro/) or [
 API documentation (swagger) through [http://188.124.37.185:5000/api/wiki/doc](http://188.124.37.185:5000/api/wiki/doc) <br /> 
 
 # RUN
-To run this project execute this commands:
+To run this project execute these commands:
 
     curl -O https://raw.githubusercontent.com/CsteerDevops1/wiki-framework/develop/deploy.sh
 
@@ -58,15 +58,14 @@ List of services:
 # Short description of services
 
 ### [Core Service](https://github.com/CsteerDevops1/wiki-framework/wiki/API)
-Core service is API for interacting with database.
+Core service is API for interacting with the database.
 
 ### [WEB UI](https://github.com/CsteerDevops1/wiki-framework/wiki/WEB-UI)
-Powered by Nginx and React. Allow to get, add, edit and delete object in database.
+Powered by Nginx and React. Allow to get, add, edit and delete objects in the database.
 
 ### [Bots list](https://github.com/CsteerDevops1/wiki-framework/wiki/Common-Info-about-Telegram-Bots)
-[CS Wiki Search Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Search-Bot) - that bot allows you to search information in database. <br />
-[CS Wiki Media Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Media-Bot) - that bot allows you to add data, stored in database. <br />
-[CS Wiki Edit Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Edit-Bot) - that bot allows you to edit data, stored in database. You can use inline Wiki Search Bot to choose object from db.
+[CS Wiki Search Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Search-Bot) - that bot allows you to search for information in the database. <br />
+[CS Wiki Edit Bot](https://github.com/CsteerDevops1/wiki-framework/wiki/CS-Wiki-Edit-Bot) - that bot allows you to add, edit or delete data, stored in the database. You can use inline Wiki Search Bot to choose an object from db.
 
 ### [Translator](https://github.com/CsteerDevops1/wiki-framework/wiki/Translator)
 Background name field translator. This use Yandex Translator for translating.
