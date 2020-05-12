@@ -1,5 +1,5 @@
 Written in React <br />
-To change hostname for web pages from default https://wf.csteer.pro, for example, to http://localhost, change 
+To change hostname for web pages from default https://wf.csteer.pro to http://localhost, for example, change 
 
 `echo "REACT_APP_HOSTNAME=https://wf.csteer.pro" > $PROJECT_DIR/web/.env`
 
