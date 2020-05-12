@@ -1,5 +1,5 @@
 ## About
-Telegram link: [@cs_wiki_search_bot](t.me/cs_wiki_search_bot)
+Telegram link: [@cs_wiki_search_bot](https://t.me/cs_wiki_search_bot)
 
 ## Deploy
 Require `telegramBots/userBot/.env` file to successfully start container specified in [docker-compose.yml](../blob/develop/docker-compose.yml)
