@@ -19,9 +19,9 @@ Flask application for authorization is independent from main api app and attache
 
 All the environment variables used in service can be passed via .env file in coreService/
 
-API documentation for /api/wiki is on /api/wiki/doc <br /> 
-API documentation for /api/wiki/auth/login is on /api/wiki/auth/doc <br /> 
-Admin panel is on /api/wiki/auth/admin <br /> 
+API documentation for /api/wiki is on http://wf.csteer.pro:5000/api/wiki/doc <br /> 
+API documentation for /api/wiki/auth/login is on http://wf.csteer.pro:5000/api/wiki/auth/doc <br /> 
+Admin panel is on https://wf.csteer.pro/api/wiki/auth/admin/ <br /> 
 
 API validates all the post requests with schema.json. All the communications with api are implemented over HTTP with json body. Examples of requests can be found on SwaggerUI page. /web/ container can work as a reverse proxy for this service.
 
