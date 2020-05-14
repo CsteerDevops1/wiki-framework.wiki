@@ -52,3 +52,5 @@ All of the settings related to roles/users are set in coreService/authorization/
 Token validation is emplemented in main api with coreService/wiki_api/token_protection.py decorator.
 
 Author and maintainer: [Mikhail](https://github.com/takikokos) <br /> 
+
+![](https://i.imgur.com/C7ohwvR.jpg)
