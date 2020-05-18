@@ -20,6 +20,9 @@ PROXY_PASSWORD=
 Only HTTP proxies available.
 
 # Usage
+
+Use /login command to get permissions assigned to your role.
+
 ## Editing
 At first you should choose what object to edit, there are 3 options:
 - type `name OBJECT` or `/name OBJECT` to search for item with name "OBJECT"
